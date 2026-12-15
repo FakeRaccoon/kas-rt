@@ -154,7 +154,7 @@ tr:last-child td{border-bottom:0}
 <p>Wilayahnya ditulis “gang timur” dan “gg8 barat”, nominalnya “Rp 88.500” dan “Rp.50.000”, dan hanya pesan pertama yang mencantumkan tanggal. Sesama warga paham maksudnya, tetapi rumus spreadsheet tidak. Meminta semua orang memakai format baku juga sulit, jadi bot yang harus menyesuaikan.</p>
 
 <h2 id="cara-kerja">Cara kerja bot</h2>
-<p>Setiap pesan di grup diteruskan <span class="tool waha">WAHA</span> ke <span class="tool hermes">Hermes Agent</span>. Pesan yang bukan laporan keuangan dilewati. Laporan dibaca oleh model AI melalui <span class="tool nr">9router</span> untuk mengambil jenis transaksi, keperluan, tanggal, dan nominal. Hasilnya lalu dicek oleh kode di <span class="tool hermes">Hermes Agent</span>: nominal yang dibaca AI harus benar-benar tertulis di pesan aslinya. Kalau tidak lolos, bot bertanya ke bendahara lewat chat pribadi.</p>
+<p>Setiap pesan di grup diteruskan <span class="tool waha">WAHA</span> ke <span class="tool hermes">Hermes Agent</span>. Pesan yang bukan laporan keuangan dilewati. Laporan dibaca oleh <span class="tool hermes">Hermes Agent</span> memakai model AI dari <span class="tool nr">9router</span> untuk mengambil jenis transaksi, keperluan, tanggal, dan nominal. Hasilnya lalu dicek oleh kode di <span class="tool hermes">Hermes Agent</span>: nominal yang dibaca AI harus benar-benar tertulis di pesan aslinya. Kalau tidak lolos, bot bertanya ke bendahara lewat chat pribadi.</p>
 <figure class="flow"><div class="panel">
 <svg viewBox="0 0 440 550" role="img" aria-label="Flowchart pemrosesan pesan">
 <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="ah" d="M0 0L10 5L0 10z"/></marker></defs>
@@ -167,7 +167,7 @@ tr:last-child td{border-bottom:0}
 <rect class="n" x="270" y="88" width="160" height="40" rx="6"/><text x="350" y="108">Diabaikan</text>
 <path class="e" d="M140 142V162" marker-end="url(#ah)"/><text class="l" x="146" y="152">Ya</text>
 <rect class="n ai" x="40" y="162" width="200" height="44" rx="6"/>
-<text x="140" y="177">Dibaca model AI</text><text class="s" x="140" y="193">lewat 9router</text>
+<text x="140" y="177">Dibaca model AI</text><text class="s" x="140" y="193">Hermes Agent · model dari 9router</text>
 <path class="e" d="M140 206V226" marker-end="url(#ah)"/>
 <path class="n" d="M140 226L230 260L140 294L50 260Z"/>
 <text x="140" y="260">Lolos validasi?</text>
